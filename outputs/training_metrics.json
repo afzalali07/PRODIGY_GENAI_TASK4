@@ -1,0 +1,200 @@
+{
+  "architecture": "Pix2Pix (7-level U-Net Generator + PatchGAN Discriminator)",
+  "device": "cpu",
+  "train_pairs": 120,
+  "val_pairs": 20,
+  "image_size": 128,
+  "base_channels": 24,
+  "generator_params": 5886411,
+  "discriminator_params": 393145,
+  "epochs": 18,
+  "batch_size": 8,
+  "learning_rate": 0.0003,
+  "lambda_l1": 100.0,
+  "best_epoch": 17,
+  "best_val_l1": 0.1312,
+  "best_val_psnr": 19.77,
+  "total_training_seconds": 342.08,
+  "history": [
+    {
+      "epoch": 1,
+      "d_loss": 0.4841,
+      "g_total_loss": 32.5703,
+      "g_gan_loss": 1.3275,
+      "g_l1_loss": 0.3124,
+      "val_l1": 0.3375,
+      "val_psnr": 14.03,
+      "epoch_seconds": 19.5
+    },
+    {
+      "epoch": 2,
+      "d_loss": 0.3014,
+      "g_total_loss": 22.6239,
+      "g_gan_loss": 2.1125,
+      "g_l1_loss": 0.2051,
+      "val_l1": 0.2081,
+      "val_psnr": 17.47,
+      "epoch_seconds": 18.57
+    },
+    {
+      "epoch": 3,
+      "d_loss": 0.5337,
+      "g_total_loss": 17.9227,
+      "g_gan_loss": 1.4594,
+      "g_l1_loss": 0.1646,
+      "val_l1": 0.1569,
+      "val_psnr": 18.89,
+      "epoch_seconds": 18.25
+    },
+    {
+      "epoch": 4,
+      "d_loss": 0.4998,
+      "g_total_loss": 16.0016,
+      "g_gan_loss": 1.285,
+      "g_l1_loss": 0.1472,
+      "val_l1": 0.1419,
+      "val_psnr": 19.41,
+      "epoch_seconds": 18.79
+    },
+    {
+      "epoch": 5,
+      "d_loss": 0.3077,
+      "g_total_loss": 15.784,
+      "g_gan_loss": 1.6031,
+      "g_l1_loss": 0.1418,
+      "val_l1": 0.1412,
+      "val_psnr": 19.5,
+      "epoch_seconds": 19.43
+    },
+    {
+      "epoch": 6,
+      "d_loss": 0.5437,
+      "g_total_loss": 15.0582,
+      "g_gan_loss": 1.2318,
+      "g_l1_loss": 0.1383,
+      "val_l1": 0.1429,
+      "val_psnr": 19.4,
+      "epoch_seconds": 18.75
+    },
+    {
+      "epoch": 7,
+      "d_loss": 0.3007,
+      "g_total_loss": 15.4602,
+      "g_gan_loss": 1.783,
+      "g_l1_loss": 0.1368,
+      "val_l1": 0.1345,
+      "val_psnr": 19.69,
+      "epoch_seconds": 18.58
+    },
+    {
+      "epoch": 8,
+      "d_loss": 0.2097,
+      "g_total_loss": 15.6026,
+      "g_gan_loss": 2.1421,
+      "g_l1_loss": 0.1346,
+      "val_l1": 0.1341,
+      "val_psnr": 19.69,
+      "epoch_seconds": 19.28
+    },
+    {
+      "epoch": 9,
+      "d_loss": 0.1949,
+      "g_total_loss": 15.8157,
+      "g_gan_loss": 2.2839,
+      "g_l1_loss": 0.1353,
+      "val_l1": 0.1371,
+      "val_psnr": 19.55,
+      "epoch_seconds": 18.45
+    },
+    {
+      "epoch": 10,
+      "d_loss": 0.4638,
+      "g_total_loss": 14.7956,
+      "g_gan_loss": 1.6839,
+      "g_l1_loss": 0.1311,
+      "val_l1": 0.1348,
+      "val_psnr": 19.73,
+      "epoch_seconds": 18.33
+    },
+    {
+      "epoch": 11,
+      "d_loss": 0.2736,
+      "g_total_loss": 15.652,
+      "g_gan_loss": 2.2624,
+      "g_l1_loss": 0.1339,
+      "val_l1": 0.1325,
+      "val_psnr": 19.79,
+      "epoch_seconds": 18.1
+    },
+    {
+      "epoch": 12,
+      "d_loss": 0.1816,
+      "g_total_loss": 15.6652,
+      "g_gan_loss": 2.5829,
+      "g_l1_loss": 0.1308,
+      "val_l1": 0.143,
+      "val_psnr": 19.23,
+      "epoch_seconds": 19.58
+    },
+    {
+      "epoch": 13,
+      "d_loss": 0.328,
+      "g_total_loss": 15.5791,
+      "g_gan_loss": 2.3657,
+      "g_l1_loss": 0.1321,
+      "val_l1": 0.133,
+      "val_psnr": 19.86,
+      "epoch_seconds": 18.32
+    },
+    {
+      "epoch": 14,
+      "d_loss": 0.4407,
+      "g_total_loss": 14.6438,
+      "g_gan_loss": 1.9169,
+      "g_l1_loss": 0.1273,
+      "val_l1": 0.1436,
+      "val_psnr": 19.5,
+      "epoch_seconds": 18.45
+    },
+    {
+      "epoch": 15,
+      "d_loss": 0.4347,
+      "g_total_loss": 14.3482,
+      "g_gan_loss": 1.909,
+      "g_l1_loss": 0.1244,
+      "val_l1": 0.1373,
+      "val_psnr": 19.65,
+      "epoch_seconds": 18.47
+    },
+    {
+      "epoch": 16,
+      "d_loss": 0.4446,
+      "g_total_loss": 13.6372,
+      "g_gan_loss": 1.5714,
+      "g_l1_loss": 0.1207,
+      "val_l1": 0.1434,
+      "val_psnr": 19.38,
+      "epoch_seconds": 22.95
+    },
+    {
+      "epoch": 17,
+      "d_loss": 0.4846,
+      "g_total_loss": 13.0224,
+      "g_gan_loss": 1.3387,
+      "g_l1_loss": 0.1168,
+      "val_l1": 0.1312,
+      "val_psnr": 19.77,
+      "epoch_seconds": 18.13
+    },
+    {
+      "epoch": 18,
+      "d_loss": 0.5688,
+      "g_total_loss": 12.5375,
+      "g_gan_loss": 1.2927,
+      "g_l1_loss": 0.1124,
+      "val_l1": 0.138,
+      "val_psnr": 19.54,
+      "epoch_seconds": 18.87
+    }
+  ]
+}
